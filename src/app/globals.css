@@ -33,6 +33,10 @@ html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  width: 100%;
+  min-height: 100%;
+  min-height: 100svh;
+  min-height: 100dvh;
 }
 
 body {
@@ -41,6 +45,19 @@ body {
   font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
   overflow-x: clip;
   min-width: 0;
+  width: 100%;
+  min-height: 100%;
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+/* Full-canvas page shell — edge to edge on every device */
+.site-canvas {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  min-height: 100svh;
+  min-height: 100dvh;
 }
 
 img,
@@ -452,7 +469,7 @@ a,
   }
 }
 
-/* Short landscape phones — keep heroes usable */
+/* Short landscape phones / foldables — keep heroes usable */
 @media (max-height: 480px) and (orientation: landscape) {
   .hero-stage {
     min-height: auto !important;
@@ -463,5 +480,19 @@ a,
     padding-top: 5.5rem !important;
     padding-bottom: 2rem !important;
     align-items: center !important;
+  }
+}
+
+/* Large tablets & small laptops — comfortable reading measure */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .site-canvas main {
+    font-size: 1.02rem;
+  }
+}
+
+/* Ultra-wide desktops — keep content readable, canvas still full-bleed */
+@media (min-width: 1920px) {
+  .site-canvas {
+    font-size: 1.05rem;
   }
 }

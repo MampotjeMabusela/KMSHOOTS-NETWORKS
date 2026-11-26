@@ -36,12 +36,16 @@ export const CONTACT = {
 } as const;
 
 export const NAV_LINKS = [
-  { href: "/", label: "Home" },
-  { href: "/services", label: "Services" },
-  { href: "/portfolio", label: "Portfolio" },
-  { href: "/about", label: "About" },
-  { href: "/business-marketing", label: "Business Marketing" },
-  { href: "/contact", label: "Contact" },
+  { href: "/", label: "Home", short: "Home" },
+  { href: "/services", label: "Services", short: "Services" },
+  { href: "/portfolio", label: "Portfolio", short: "Portfolio" },
+  { href: "/about", label: "About", short: "About" },
+  {
+    href: "/business-marketing",
+    label: "Business Marketing",
+    short: "Marketing",
+  },
+  { href: "/contact", label: "Contact", short: "Contact" },
 ] as const;
 
 export const SERVICES = [

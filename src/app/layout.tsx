@@ -67,7 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-ZA"
       className={`${outfit.variable} ${cormorant.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col overflow-x-clip bg-ink text-cream">
+      <body className="flex min-h-full w-full flex-col overflow-x-clip bg-ink text-cream">
         <SiteShell>{children}</SiteShell>
       </body>
     </html>

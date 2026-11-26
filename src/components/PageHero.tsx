@@ -17,7 +17,7 @@ export function PageHero({
   children,
 }: PageHeroProps) {
   return (
-    <section className="hero-stage relative isolate min-h-[min(72svh,720px)] overflow-hidden bg-ink pt-[max(5rem,calc(env(safe-area-inset-top,0px)+4.5rem))] supports-[height:100dvh]:min-h-[min(72dvh,720px)] sm:pt-[max(6rem,calc(env(safe-area-inset-top,0px)+5.5rem))]">
+    <section className="hero-stage relative isolate w-full min-h-[min(72svh,720px)] overflow-hidden bg-ink pt-[max(5rem,calc(env(safe-area-inset-top,0px)+4.5rem))] supports-[height:100dvh]:min-h-[min(72dvh,720px)] sm:pt-[max(6rem,calc(env(safe-area-inset-top,0px)+5.5rem))]">
       <FullBleedPhoto src={image.src} alt={image.alt} priority dim />
 
       <div className="hero-stage-inner relative z-10 mx-auto flex min-h-[min(56svh,560px)] max-w-7xl items-end px-4 pb-[max(3rem,calc(env(safe-area-inset-bottom,0px)+2rem))] pt-10 supports-[height:100dvh]:min-h-[min(56dvh,560px)] sm:items-center sm:px-6 sm:pb-16 sm:pt-14 lg:px-8">

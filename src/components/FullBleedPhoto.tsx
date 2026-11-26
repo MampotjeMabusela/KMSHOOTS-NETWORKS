@@ -22,8 +22,8 @@ export function FullBleedPhoto({
   dim = false,
 }: FullBleedPhotoProps) {
   return (
-    <div className={`absolute inset-0 overflow-hidden bg-ink ${className}`}>
-      {/* Atmosphere fill — covers empty bands without cropping the hero read */}
+    <div className={`absolute inset-0 h-full w-full overflow-hidden bg-ink ${className}`}>
+      {/* Atmosphere fill — edge-to-edge canvas on every screen size */}
       <Image
         src={src}
         alt=""
@@ -32,7 +32,7 @@ export function FullBleedPhoto({
         aria-hidden
         priority={priority}
         quality={95}
-        className="scale-110 object-cover object-center opacity-45 blur-2xl"
+        className="scale-110 object-cover object-center opacity-50 blur-2xl"
       />
 
       {/* True photograph — complete frame, high quality, centered */}
@@ -43,7 +43,7 @@ export function FullBleedPhoto({
         sizes="100vw"
         priority={priority}
         quality={100}
-        className={`object-contain object-center ${dim ? "opacity-55" : "opacity-80"}`}
+        className={`object-contain object-center ${dim ? "opacity-55" : "opacity-85"}`}
       />
 
       {/* Professional vignette for typography */}

@@ -45,7 +45,7 @@ export function Hero() {
       ref={stageRef}
       onMouseMove={onMove}
       onMouseLeave={onLeave}
-      className="hero-stage relative isolate min-h-[100svh] overflow-hidden bg-ink supports-[height:100dvh]:min-h-dvh"
+      className="hero-stage relative isolate w-full min-h-[100svh] overflow-hidden bg-ink supports-[height:100dvh]:min-h-dvh"
     >
       <motion.div
         style={{ x: shiftX, y: shiftY }}
