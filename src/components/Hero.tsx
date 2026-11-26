@@ -49,17 +49,23 @@ export function Hero() {
     >
       <motion.div
         style={{ x: shiftX, y: shiftY }}
-        className="absolute inset-[-3%]"
+        className="absolute inset-[-4%]"
       >
-        <FullBleedPhoto src={hero.src} alt={hero.alt} priority dim />
+        <FullBleedPhoto
+          src={hero.src}
+          alt={hero.alt}
+          priority
+          dim
+          focus={hero.focus}
+        />
       </motion.div>
 
-      <div className="hero-stage-inner relative z-10 mx-auto flex min-h-[100svh] max-w-7xl items-end px-4 pb-[max(3.5rem,calc(env(safe-area-inset-bottom,0px)+3rem))] pt-[max(7rem,calc(env(safe-area-inset-top,0px)+5.5rem))] supports-[height:100dvh]:min-h-dvh sm:items-center sm:px-6 sm:pb-16 lg:px-8 lg:pt-24">
+      <div className="hero-stage-inner relative z-10 flex min-h-[100svh] w-full items-end px-[max(1rem,env(safe-area-inset-left,0px))] pr-[max(1rem,env(safe-area-inset-right,0px))] pb-[max(3.5rem,calc(env(safe-area-inset-bottom,0px)+3rem))] pt-[max(7rem,calc(env(safe-area-inset-top,0px)+5.5rem))] supports-[height:100dvh]:min-h-dvh sm:items-center sm:px-8 sm:pb-16 lg:px-12 lg:pt-24 xl:px-16">
         <motion.div
           initial={{ opacity: 0, y: 36 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-          className="w-full max-w-xl"
+          className="w-full max-w-2xl"
         >
           <motion.p
             initial={{ opacity: 0, x: -16 }}

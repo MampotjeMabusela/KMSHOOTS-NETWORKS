@@ -5,26 +5,35 @@
  * Portfolio film frames (17): /portfolio only — grouped by category
  */
 
+/**
+ * focus = CSS object-position — keeps faces / key subjects in frame
+ * when the photo is cropped to fill a wide header canvas.
+ */
 export const PAGE_HEROES = {
   home: {
     src: "/images/hd/08-weddings-aisle.jpg",
     alt: "Bride and groom celebrating down the aisle — K.M. Shoots wedding coverage",
+    focus: "68% 28%",
   },
   services: {
     src: "/images/hd/17-events-cultural.jpg",
     alt: "Colourful cultural event coverage — K.M. Shoots services",
+    focus: "58% 32%",
   },
   about: {
     src: "/images/hd/15-corporate-office.jpg",
     alt: "K.M. Shoots Networks in the studio office",
+    focus: "48% 18%",
   },
   business: {
     src: "/images/hd/01-corporate-guard-dusk.jpg",
     alt: "Corporate brand photography with K.M. Shoots creative mark",
+    focus: "52% 18%",
   },
   contact: {
     src: "/images/hd/02-corporate-guard-studio.jpg",
     alt: "Studio corporate portrait — contact KMSHOOTS NETWORKS",
+    focus: "55% 16%",
   },
 } as const;
 
